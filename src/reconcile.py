@@ -5,7 +5,10 @@ import pandas as pd
 ROOT = Path(__file__).resolve().parents[1]
 a = pd.read_csv(ROOT/"data"/"ledger_a.csv")
 b = pd.read_csv(ROOT/"data"/"ledger_b.csv")
-m = a.merge(b, on="transaction_id", how="outer", suffixes=("_a","_b"), indicator=True)
+for ledger in (a, b):
+    if ledger["transaction_id"].isna().any():
+        raise ValueError("Missing transaction ID in ledger")
+m = a.merge(b, on="transaction_id", how="outer", suffixes=("_a","_b"), indicator=True, validate="one_to_one")
 def classify(r):
     if r["_merge"] == "left_only": return "MISSING_IN_B"
     if r["_merge"] == "right_only": return "MISSING_IN_A"
