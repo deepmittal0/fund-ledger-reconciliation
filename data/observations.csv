@@ -1,0 +1,5 @@
+transaction_id,left_cents,right_cents,age_days
+T1,10000,10000,0
+T2,25000,24500,4
+T3,7500,,8
+T4,,9000,6

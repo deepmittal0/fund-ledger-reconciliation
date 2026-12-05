@@ -1,0 +1,14 @@
+{
+  "description": "Matches two ledger extracts by transaction ID, flags missing entries and amount differences, and reports the age of exceptions.",
+  "topics": [
+    "reconciliation",
+    "financial-data",
+    "exception-management",
+    "accounting",
+    "python",
+    "sql",
+    "portfolio-project"
+  ],
+  "social_preview": "assets/social-preview.png",
+  "source_revision": "4e757093d13f643d42224ee296d0fc1fd39812f9"
+}

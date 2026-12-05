@@ -1,0 +1,33 @@
+{
+  "metrics": {
+    "Unmatched or unequal": 3,
+    "Gross variance (cents)": 17000,
+    "Oldest break (days)": 8
+  },
+  "rows": [
+    {
+      "transaction_id": "T3",
+      "status": "missing right",
+      "variance_cents": 7500,
+      "age_days": 8
+    },
+    {
+      "transaction_id": "T4",
+      "status": "missing left",
+      "variance_cents": -9000,
+      "age_days": 6
+    },
+    {
+      "transaction_id": "T2",
+      "status": "amount mismatch",
+      "variance_cents": 500,
+      "age_days": 4
+    },
+    {
+      "transaction_id": "T1",
+      "status": "match",
+      "variance_cents": 0,
+      "age_days": 0
+    }
+  ]
+}
